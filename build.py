@@ -648,7 +648,7 @@ def build_404():
 <a class="btn btn-red" href="/vi/">Trang chủ</a><a class="btn btn-dark" href="/en/">Home (English)</a></p></section>'''
     out = layout(c, title="404", desc=UI["vi"]["nf_d"], body=body, alts={}, noindex=True)
     out = out.replace('href="assets/', 'href="/assets/').replace('src="assets/', 'src="/assets/')
-    for l in ("vi", "en"): out = out.replace(f'href="{l}/', f'href="/{l}/')
+    for l in LANGS: out = out.replace(f'href="{l}/', f'href="/{l}/')
     open(os.path.join(OUT, "404.html"), "w", encoding="utf-8").write(out)
 
 def build_root():

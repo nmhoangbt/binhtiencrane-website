@@ -493,7 +493,7 @@ REFS = [('Lọc dầu Long Sơn', 'Long Son Refinery', 'Bà Rịa – Vũng Tàu
  ('Cầu Bính, cầu Rào 2', 'Binh & Rao 2 bridges', 'Hải Phòng', (20.88, 106.67)),
  ('Thủy điện Xekaman', 'Xekaman Hydropower', 'Lào / Laos', (14.85, 107.15))]
 
-REF_PLACES_EN = {'Bà Rịa – Vũng Tàu': 'Ba Ria  Vung Tau',
+REF_PLACES_EN = {'Bà Rịa – Vũng Tàu': 'Ba Ria – Vung Tau',
  'Quảng Ninh': 'Quang Ninh',
  'Hà Tĩnh': 'Ha Tinh',
  'Quảng Nam / Nghệ An': 'Quang Nam / Nghe An',
